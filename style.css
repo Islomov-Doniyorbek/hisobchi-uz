@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+.container .imageSlider {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+.imageSlider img {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    animation-duration: calc(var(--i) * 5s);
+    animation: slide 10s linear infinite;
+}
+@keyframes slide {
+    0%{
+        opacity: 1;
+    }
+    80%{
+        opacity: 1;
+    }
+    100%{
+        overflow: 0;
+    }
+}
+
+.container .contentBox {
+    position: absolute;
+    background: linear-gradient(to right, #02544ff7, #02544eb8, #02544e6d, rgba(2, 84, 78, 0));
+    height: 100vh;
+    width: 60%;
+}
+.contentBox .companyname {
+    position: absolute;
+    top: 140px;
+    left: 120px;
+}
+.companyname p 
+{
+    color: white;
+}
+.companyname p.name img {
+    width: 300px;
+}
+.companyname p.shior {
+    font-size: 30px;  
+}
+.companyname p.address {
+    font-size: 18px; 
+}
+.btns {
+    position: absolute;
+    top: 400px;
+    left: 120px;
+}
+.btns button {
+    position: relative;
+    padding: 18px 20px;
+    border-radius: 8px;
+    font-size: 22px;
+    outline: none;
+    cursor: pointer;
+    background: #02544f;
+    border: none;
+    color: azure;
+}
+.btns button a {
+    color: azure;
+    text-decoration: none;
+}
+.btns button .fa-phone {
+    animation: jiring 3s linear infinite;
+}
+.btns button:first-child:hover .fa-phone {
+    filter: drop-shadow(0 0 10px azure) drop-shadow(0 0 14px azure) drop-shadow(0 0 18px azure);
+    text-shadow: 0 0 6px azure;
+    animation: jiring 0.04s linear infinite;
+}
+@keyframes jiring {
+    0%, 100% {
+        transform: rotate(40deg);
+    }
+    50%{
+        transform: rotate(-15deg);
+    }
+}
+.btns button:last-child:hover .fa-telegram {
+    filter: drop-shadow(0 0 10px azure) drop-shadow(0 0 14px azure) drop-shadow(0 0 18px azure);
+    /* text-shadow: 0 0 6px azure; */
+    animation: fly 0.6s linear infinite;
+}
+@keyframes fly {
+    0% {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+    70%{
+        opacity: 1;
+    }
+    100%{
+        transform: translate(10px, -10px);
+        opacity: 0;
+    }
+}
